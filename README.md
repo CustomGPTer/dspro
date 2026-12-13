@@ -12,12 +12,28 @@
 
 DS Pro plays the Nintendo DS and DSi game files you own with the melonDS engine: two-screen layouts, per-game settings, microphone, camera and lid, save states, automatic recovery, checked save backups, cheats, three control styles, controllers and touch calibration. No internet permission.
 
-- Built on the melonDS engine, for DS and compatible DSi games
-- Both screens, laid out how you like, with per-game rendering and controls
-- Microphone, camera and lid close for the games that use them
-- Save states, fast-forward, checked save backups and safety copies
-- Touch controls, game controllers and three control styles
-- No internet permission, no adverts, no tracking. No games or firmware included
+### Play
+
+- **DS and DSi:** DS games and compatible DSi games, with your own firmware if a game needs it.
+- **Two screens your way:** Several layouts for portrait and landscape, and your own.
+- **Microphone, camera and lid:** Real microphone and camera for the games that use them, and a lid-close button.
+- **Fast-forward and slow motion:** Hold or toggle the speed button.
+- **Per-game settings:** Rendering, controls and layout saved for each game.
+
+### Saves
+
+- **Save states:** Save and load at any moment.
+- **Automatic recovery:** Two rotating recovery states, so a closed app picks up where it left off.
+- **Checked backups:** Portable, checksummed save backups and safety copies before anything is replaced.
+- **Cheats:** Enable and import cheat codes.
+
+### Controls and look
+
+- **Three control styles:** Classic, solid panels or outline panels, with vibration.
+- **Game controllers:** Map any gamepad or keyboard to the DS buttons.
+- **Touch calibration:** A five-point calibration for exact touch input.
+- **Picture:** Internal resolution above native, filters and an optional thermal guard that lowers resolution when the phone gets hot.
+- **Themes:** Light or dark, three accent palettes and a hinge-style opening animation.
 
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#dspro).
 
